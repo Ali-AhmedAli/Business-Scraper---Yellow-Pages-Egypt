@@ -1,0 +1,15 @@
+{
+    "query": "عقارات",
+    "pages": 100,
+    "extract_emails": true,
+    "headless": false,
+    "min_delay": 1.5,
+    "max_delay": 3.5,
+    "max_retries": 3,
+    "page_load_timeout": 15,
+    "request_timeout": [
+        5,
+        10
+    ],
+    "implicit_wait": 5
+}

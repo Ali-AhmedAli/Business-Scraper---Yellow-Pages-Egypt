@@ -1,0 +1,761 @@
+2025-08-25 07:56:26,307 - INFO - Starting scraping for 'عقارات' - 3 pages
+2025-08-25 07:56:27,933 - INFO - 📄 Scraping page 1/3...
+2025-08-25 07:56:27,933 - INFO - Fetching page 1 (attempt 1/3)
+2025-08-25 07:56:44,550 - WARNING - Timeout loading page 1 (attempt 1)
+2025-08-25 07:56:48,142 - INFO - Fetching page 1 (attempt 2/3)
+2025-08-25 07:56:50,515 - INFO - Scraping interrupted by user
+2025-08-25 07:56:54,576 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000229755EFAA0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/3c56e341ab8756f805f35ed26712b438
+2025-08-25 07:56:58,636 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000022975625070>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/3c56e341ab8756f805f35ed26712b438
+2025-08-25 07:57:02,705 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000229758A9940>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/3c56e341ab8756f805f35ed26712b438
+2025-08-25 07:57:06,772 - INFO - WebDriver closed successfully
+2025-08-25 07:57:06,773 - WARNING - No businesses were scraped
+2025-08-25 07:57:15,008 - INFO - Starting scraping for 'عقارات' - 3 pages
+2025-08-25 07:57:16,552 - INFO - 📄 Scraping page 1/3...
+2025-08-25 07:57:16,552 - INFO - Fetching page 1 (attempt 1/3)
+2025-08-25 07:57:33,659 - WARNING - Timeout loading page 1 (attempt 1)
+2025-08-25 07:57:36,704 - INFO - Fetching page 1 (attempt 2/3)
+2025-08-25 07:57:41,418 - INFO - Scraping interrupted by user
+2025-08-25 07:57:45,491 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C836954770>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/f11520a09c7aac79edc39f554ca39430
+2025-08-25 07:57:49,556 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C8367BA390>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/f11520a09c7aac79edc39f554ca39430
+2025-08-25 07:57:53,623 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001C836994590>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/f11520a09c7aac79edc39f554ca39430
+2025-08-25 07:57:57,694 - INFO - WebDriver closed successfully
+2025-08-25 07:57:57,694 - WARNING - No businesses were scraped
+2025-08-25 08:05:04,108 - INFO - Starting scraping for 'عقارات' - 100 pages
+2025-08-25 08:05:05,779 - INFO - 📄 Scraping page 1/100...
+2025-08-25 08:05:05,779 - INFO - Fetching page 1 (attempt 1/3)
+2025-08-25 08:05:10,923 - INFO - Found 20 businesses on page
+2025-08-25 08:05:49,447 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:05:49,447 - INFO - Progress: 1.0% (1/100) | Businesses: 20 | Elapsed: 0:00:45.339183 | ETA: 1:14:48.579117
+2025-08-25 08:05:49,454 - INFO - Saved 20 records to search_info.csv
+2025-08-25 08:05:49,454 - INFO - Waiting 1.7 seconds...
+2025-08-25 08:05:51,126 - INFO - 📄 Scraping page 2/100...
+2025-08-25 08:05:51,126 - INFO - Fetching page 2 (attempt 1/3)
+2025-08-25 08:05:55,306 - INFO - Found 20 businesses on page
+2025-08-25 08:06:09,028 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:06:09,028 - INFO - Progress: 2.0% (2/100) | Businesses: 40 | Elapsed: 0:01:04.920059 | ETA: 0:53:01.082940
+2025-08-25 08:06:09,031 - INFO - Created backup: search_info_backup_20250825_080609.csv
+2025-08-25 08:06:09,034 - INFO - Saved 40 records to search_info.csv
+2025-08-25 08:06:09,038 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:06:11,881 - INFO - 📄 Scraping page 3/100...
+2025-08-25 08:06:11,881 - INFO - Fetching page 3 (attempt 1/3)
+2025-08-25 08:06:16,337 - INFO - Found 20 businesses on page
+2025-08-25 08:06:28,505 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:06:28,506 - INFO - Progress: 3.0% (3/100) | Businesses: 60 | Elapsed: 0:01:24.397521 | ETA: 0:45:28.853179
+2025-08-25 08:06:28,510 - INFO - Created backup: search_info_backup_20250825_080628.csv
+2025-08-25 08:06:28,515 - INFO - Saved 60 records to search_info.csv
+2025-08-25 08:06:28,516 - INFO - Waiting 3.5 seconds...
+2025-08-25 08:06:31,995 - INFO - 📄 Scraping page 4/100...
+2025-08-25 08:06:31,995 - INFO - Fetching page 4 (attempt 1/3)
+2025-08-25 08:06:36,010 - INFO - Found 20 businesses on page
+2025-08-25 08:06:37,044 - INFO - Scraping interrupted by user
+2025-08-25 08:06:37,050 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/d1f9d840d08f10b32c200d5cebee3138
+2025-08-25 08:06:41,140 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000020B71D7FEF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/d1f9d840d08f10b32c200d5cebee3138
+2025-08-25 08:06:45,211 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000020B71D7DE20>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/d1f9d840d08f10b32c200d5cebee3138
+2025-08-25 08:06:49,288 - INFO - WebDriver closed successfully
+2025-08-25 08:06:49,830 - INFO - Saved 60 records to search_info.xlsx
+2025-08-25 08:06:49,838 - INFO - Saved 60 records to search_info.json
+2025-08-25 08:06:49,840 - INFO - ✅ Scraping complete! 60 businesses saved in 0:01:45.731821
+2025-08-25 08:10:55,771 - INFO - Starting scraping for 'عقارات' - 100 pages
+2025-08-25 08:11:09,411 - INFO - 📄 Scraping page 1/100...
+2025-08-25 08:11:09,412 - INFO - Fetching page 1 (attempt 1/3)
+2025-08-25 08:11:24,356 - INFO - Found 20 businesses on page
+2025-08-25 08:12:16,022 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:12:16,022 - INFO - Progress: 1.0% (1/100) | Businesses: 20 | Elapsed: 0:01:20.252654 | ETA: 2:12:25.012746
+2025-08-25 08:12:16,028 - INFO - Saved 20 records to search_info.csv
+2025-08-25 08:12:16,029 - INFO - Waiting 1.5 seconds...
+2025-08-25 08:12:17,536 - INFO - 📄 Scraping page 2/100...
+2025-08-25 08:12:17,536 - INFO - Fetching page 2 (attempt 1/3)
+2025-08-25 08:12:22,725 - INFO - Found 20 businesses on page
+2025-08-25 08:12:36,571 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:12:36,571 - INFO - Progress: 2.0% (2/100) | Businesses: 40 | Elapsed: 0:01:40.800719 | ETA: 1:22:19.235280
+2025-08-25 08:12:36,633 - INFO - Saved 40 records to search_info.csv
+2025-08-25 08:12:36,635 - INFO - Waiting 3.2 seconds...
+2025-08-25 08:12:39,791 - INFO - 📄 Scraping page 3/100...
+2025-08-25 08:12:39,791 - INFO - Fetching page 3 (attempt 1/3)
+2025-08-25 08:12:44,169 - INFO - Found 20 businesses on page
+2025-08-25 08:12:56,163 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:12:56,163 - INFO - Progress: 3.0% (3/100) | Businesses: 60 | Elapsed: 0:02:00.393154 | ETA: 1:04:52.711947
+2025-08-25 08:12:56,195 - INFO - Saved 60 records to search_info.csv
+2025-08-25 08:12:56,197 - INFO - Waiting 2.4 seconds...
+2025-08-25 08:12:58,566 - INFO - 📄 Scraping page 4/100...
+2025-08-25 08:12:58,566 - INFO - Fetching page 4 (attempt 1/3)
+2025-08-25 08:13:03,753 - INFO - Found 20 businesses on page
+2025-08-25 08:13:15,235 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:13:15,235 - INFO - Progress: 4.0% (4/100) | Businesses: 80 | Elapsed: 0:02:19.464885 | ETA: 0:55:47.157216
+2025-08-25 08:13:15,268 - INFO - Saved 80 records to search_info.csv
+2025-08-25 08:13:15,280 - INFO - Waiting 3.0 seconds...
+2025-08-25 08:13:18,243 - INFO - 📄 Scraping page 5/100...
+2025-08-25 08:13:18,243 - INFO - Fetching page 5 (attempt 1/3)
+2025-08-25 08:13:22,956 - INFO - Found 20 businesses on page
+2025-08-25 08:13:36,394 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:13:36,395 - INFO - Progress: 5.0% (5/100) | Businesses: 100 | Elapsed: 0:02:40.624940 | ETA: 0:50:51.873860
+2025-08-25 08:13:36,438 - INFO - Saved 100 records to search_info.csv
+2025-08-25 08:13:36,441 - INFO - Waiting 2.3 seconds...
+2025-08-25 08:13:38,749 - INFO - 📄 Scraping page 6/100...
+2025-08-25 08:13:38,749 - INFO - Fetching page 6 (attempt 1/3)
+2025-08-25 08:13:42,625 - INFO - Found 20 businesses on page
+2025-08-25 08:13:54,674 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:13:54,674 - INFO - Progress: 6.0% (6/100) | Businesses: 120 | Elapsed: 0:02:58.904498 | ETA: 0:46:42.837104
+2025-08-25 08:13:54,707 - INFO - Saved 120 records to search_info.csv
+2025-08-25 08:13:54,708 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:13:57,492 - INFO - 📄 Scraping page 7/100...
+2025-08-25 08:13:57,492 - INFO - Fetching page 7 (attempt 1/3)
+2025-08-25 08:14:01,611 - INFO - Found 20 businesses on page
+2025-08-25 08:14:13,126 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:14:13,126 - INFO - Progress: 7.0% (7/100) | Businesses: 140 | Elapsed: 0:03:17.356496 | ETA: 0:43:42.022005
+2025-08-25 08:14:13,155 - INFO - Saved 140 records to search_info.csv
+2025-08-25 08:14:13,158 - INFO - Waiting 3.5 seconds...
+2025-08-25 08:14:16,657 - INFO - 📄 Scraping page 8/100...
+2025-08-25 08:14:16,657 - INFO - Fetching page 8 (attempt 1/3)
+2025-08-25 08:14:20,753 - INFO - Found 20 businesses on page
+2025-08-25 08:14:32,254 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:14:32,263 - INFO - Progress: 8.0% (8/100) | Businesses: 160 | Elapsed: 0:03:36.492804 | ETA: 0:41:29.667200
+2025-08-25 08:14:32,321 - INFO - Saved 160 records to search_info.csv
+2025-08-25 08:14:32,331 - INFO - Waiting 2.2 seconds...
+2025-08-25 08:14:34,552 - INFO - 📄 Scraping page 9/100...
+2025-08-25 08:14:34,552 - INFO - Fetching page 9 (attempt 1/3)
+2025-08-25 08:14:38,729 - INFO - Found 20 businesses on page
+2025-08-25 08:14:50,554 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:14:50,555 - INFO - Progress: 9.0% (9/100) | Businesses: 180 | Elapsed: 0:03:54.785419 | ETA: 0:39:33.941479
+2025-08-25 08:14:50,589 - INFO - Saved 180 records to search_info.csv
+2025-08-25 08:14:50,591 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:14:53,371 - INFO - 📄 Scraping page 10/100...
+2025-08-25 08:14:53,371 - INFO - Fetching page 10 (attempt 1/3)
+2025-08-25 08:14:57,494 - INFO - Found 20 businesses on page
+2025-08-25 08:15:09,893 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:15:09,894 - INFO - Progress: 10.0% (10/100) | Businesses: 200 | Elapsed: 0:04:14.123247 | ETA: 0:38:07.109250
+2025-08-25 08:15:09,929 - INFO - Saved 200 records to search_info.csv
+2025-08-25 08:15:09,931 - INFO - Waiting 2.4 seconds...
+2025-08-25 08:15:12,371 - INFO - 📄 Scraping page 11/100...
+2025-08-25 08:15:12,371 - INFO - Fetching page 11 (attempt 1/3)
+2025-08-25 08:15:16,593 - INFO - Found 20 businesses on page
+2025-08-25 08:15:32,761 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:15:32,762 - INFO - Progress: 11.0% (11/100) | Businesses: 220 | Elapsed: 0:04:36.992195 | ETA: 0:37:21.118701
+2025-08-25 08:15:32,802 - INFO - Saved 220 records to search_info.csv
+2025-08-25 08:15:32,802 - INFO - Waiting 2.5 seconds...
+2025-08-25 08:15:35,335 - INFO - 📄 Scraping page 12/100...
+2025-08-25 08:15:35,335 - INFO - Fetching page 12 (attempt 1/3)
+2025-08-25 08:15:39,945 - INFO - Found 20 businesses on page
+2025-08-25 08:15:52,466 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:15:52,466 - INFO - Progress: 12.0% (12/100) | Businesses: 240 | Elapsed: 0:04:56.695934 | ETA: 0:36:15.770168
+2025-08-25 08:15:52,515 - INFO - Saved 240 records to search_info.csv
+2025-08-25 08:15:52,516 - INFO - Waiting 3.4 seconds...
+2025-08-25 08:15:55,949 - INFO - 📄 Scraping page 13/100...
+2025-08-25 08:15:55,950 - INFO - Fetching page 13 (attempt 1/3)
+2025-08-25 08:16:03,022 - INFO - Found 20 businesses on page
+2025-08-25 08:16:23,569 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:16:23,570 - INFO - Progress: 13.0% (13/100) | Businesses: 260 | Elapsed: 0:05:27.800557 | ETA: 0:36:33.742149
+2025-08-25 08:16:23,615 - INFO - Saved 259 records to search_info.csv
+2025-08-25 08:16:23,618 - INFO - Waiting 2.2 seconds...
+2025-08-25 08:16:25,856 - INFO - 📄 Scraping page 14/100...
+2025-08-25 08:16:25,856 - INFO - Fetching page 14 (attempt 1/3)
+2025-08-25 08:16:29,723 - INFO - Found 20 businesses on page
+2025-08-25 08:17:04,189 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:17:04,190 - INFO - Progress: 14.0% (14/100) | Businesses: 280 | Elapsed: 0:06:08.419740 | ETA: 0:37:43.149856
+2025-08-25 08:17:04,239 - INFO - Saved 279 records to search_info.csv
+2025-08-25 08:17:04,241 - INFO - Waiting 2.1 seconds...
+2025-08-25 08:17:06,296 - INFO - 📄 Scraping page 15/100...
+2025-08-25 08:17:06,296 - INFO - Fetching page 15 (attempt 1/3)
+2025-08-25 08:17:10,310 - INFO - Found 20 businesses on page
+2025-08-25 08:17:24,217 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:17:24,218 - INFO - Progress: 15.0% (15/100) | Businesses: 300 | Elapsed: 0:06:28.448286 | ETA: 0:36:41.206920
+2025-08-25 08:17:24,257 - INFO - Saved 299 records to search_info.csv
+2025-08-25 08:17:24,260 - INFO - Waiting 2.7 seconds...
+2025-08-25 08:17:26,966 - INFO - 📄 Scraping page 16/100...
+2025-08-25 08:17:26,966 - INFO - Fetching page 16 (attempt 1/3)
+2025-08-25 08:17:30,796 - INFO - Found 20 businesses on page
+2025-08-25 08:17:54,002 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:17:54,003 - INFO - Progress: 16.0% (16/100) | Businesses: 320 | Elapsed: 0:06:58.233238 | ETA: 0:36:35.724468
+2025-08-25 08:17:54,046 - INFO - Saved 319 records to search_info.csv
+2025-08-25 08:17:54,047 - INFO - Waiting 1.7 seconds...
+2025-08-25 08:17:55,702 - INFO - 📄 Scraping page 17/100...
+2025-08-25 08:17:55,702 - INFO - Fetching page 17 (attempt 1/3)
+2025-08-25 08:17:59,402 - INFO - Found 20 businesses on page
+2025-08-25 08:18:12,452 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:18:12,453 - INFO - Progress: 17.0% (17/100) | Businesses: 340 | Elapsed: 0:07:16.683252 | ETA: 0:35:32.041750
+2025-08-25 08:18:12,491 - INFO - Saved 339 records to search_info.csv
+2025-08-25 08:18:12,492 - INFO - Waiting 2.4 seconds...
+2025-08-25 08:18:14,905 - INFO - 📄 Scraping page 18/100...
+2025-08-25 08:18:14,905 - INFO - Fetching page 18 (attempt 1/3)
+2025-08-25 08:18:18,536 - INFO - Found 20 businesses on page
+2025-08-25 08:18:31,973 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:18:31,973 - INFO - Progress: 18.0% (18/100) | Businesses: 360 | Elapsed: 0:07:36.203031 | ETA: 0:34:38.258266
+2025-08-25 08:18:32,015 - INFO - Saved 359 records to search_info.csv
+2025-08-25 08:18:32,016 - INFO - Waiting 1.6 seconds...
+2025-08-25 08:18:33,667 - INFO - 📄 Scraping page 19/100...
+2025-08-25 08:18:33,667 - INFO - Fetching page 19 (attempt 1/3)
+2025-08-25 08:18:37,939 - INFO - Found 20 businesses on page
+2025-08-25 08:18:49,756 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:18:49,756 - INFO - Progress: 19.0% (19/100) | Businesses: 380 | Elapsed: 0:07:53.986543 | ETA: 0:33:40.679460
+2025-08-25 08:18:49,795 - INFO - Saved 379 records to search_info.csv
+2025-08-25 08:18:49,796 - INFO - Waiting 1.6 seconds...
+2025-08-25 08:18:51,380 - INFO - 📄 Scraping page 20/100...
+2025-08-25 08:18:51,380 - INFO - Fetching page 20 (attempt 1/3)
+2025-08-25 08:18:55,129 - INFO - Found 20 businesses on page
+2025-08-25 08:19:09,577 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:19:09,577 - INFO - Progress: 20.0% (20/100) | Businesses: 400 | Elapsed: 0:08:13.807586 | ETA: 0:32:55.230320
+2025-08-25 08:19:09,617 - INFO - Saved 399 records to search_info.csv
+2025-08-25 08:19:09,620 - INFO - Waiting 2.9 seconds...
+2025-08-25 08:19:12,536 - INFO - 📄 Scraping page 21/100...
+2025-08-25 08:19:12,536 - INFO - Fetching page 21 (attempt 1/3)
+2025-08-25 08:19:16,240 - INFO - Found 20 businesses on page
+2025-08-25 08:19:29,425 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:19:29,425 - INFO - Progress: 21.0% (21/100) | Businesses: 420 | Elapsed: 0:08:33.655554 | ETA: 0:32:12.323252
+2025-08-25 08:19:29,474 - INFO - Saved 419 records to search_info.csv
+2025-08-25 08:19:29,475 - INFO - Waiting 1.8 seconds...
+2025-08-25 08:19:31,316 - INFO - 📄 Scraping page 22/100...
+2025-08-25 08:19:31,316 - INFO - Fetching page 22 (attempt 1/3)
+2025-08-25 08:19:36,005 - INFO - Found 20 businesses on page
+2025-08-25 08:19:52,684 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:19:52,685 - INFO - Progress: 22.0% (22/100) | Businesses: 440 | Elapsed: 0:08:56.915537 | ETA: 0:31:43.609656
+2025-08-25 08:19:52,723 - INFO - Saved 439 records to search_info.csv
+2025-08-25 08:19:52,725 - INFO - Waiting 3.3 seconds...
+2025-08-25 08:19:56,046 - INFO - 📄 Scraping page 23/100...
+2025-08-25 08:19:56,046 - INFO - Fetching page 23 (attempt 1/3)
+2025-08-25 08:20:00,566 - INFO - Found 20 businesses on page
+2025-08-25 08:20:22,033 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:20:22,034 - INFO - Progress: 23.0% (23/100) | Businesses: 460 | Elapsed: 0:09:26.263921 | ETA: 0:31:35.753090
+2025-08-25 08:20:22,075 - INFO - Saved 459 records to search_info.csv
+2025-08-25 08:20:22,076 - INFO - Waiting 1.8 seconds...
+2025-08-25 08:20:23,911 - INFO - 📄 Scraping page 24/100...
+2025-08-25 08:20:23,911 - INFO - Fetching page 24 (attempt 1/3)
+2025-08-25 08:20:27,728 - INFO - Found 20 businesses on page
+2025-08-25 08:20:40,006 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:20:40,006 - INFO - Progress: 24.0% (24/100) | Businesses: 480 | Elapsed: 0:09:44.236142 | ETA: 0:30:50.081148
+2025-08-25 08:20:40,053 - INFO - Saved 479 records to search_info.csv
+2025-08-25 08:20:40,055 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:20:42,873 - INFO - 📄 Scraping page 25/100...
+2025-08-25 08:20:42,873 - INFO - Fetching page 25 (attempt 1/3)
+2025-08-25 08:20:47,509 - INFO - Found 20 businesses on page
+2025-08-25 08:20:58,933 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:20:58,934 - INFO - Progress: 25.0% (25/100) | Businesses: 500 | Elapsed: 0:10:03.163016 | ETA: 0:30:09.489075
+2025-08-25 08:20:58,975 - INFO - Saved 499 records to search_info.csv
+2025-08-25 08:20:58,976 - INFO - Waiting 1.6 seconds...
+2025-08-25 08:21:00,610 - INFO - 📄 Scraping page 26/100...
+2025-08-25 08:21:00,610 - INFO - Fetching page 26 (attempt 1/3)
+2025-08-25 08:21:04,507 - INFO - Found 20 businesses on page
+2025-08-25 08:21:26,152 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:21:26,152 - INFO - Progress: 26.0% (26/100) | Businesses: 520 | Elapsed: 0:10:30.382581 | ETA: 0:29:54.165816
+2025-08-25 08:21:26,193 - INFO - Saved 519 records to search_info.csv
+2025-08-25 08:21:26,194 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:21:28,948 - INFO - 📄 Scraping page 27/100...
+2025-08-25 08:21:28,948 - INFO - Fetching page 27 (attempt 1/3)
+2025-08-25 08:21:32,860 - INFO - Found 20 businesses on page
+2025-08-25 08:21:44,394 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:21:44,395 - INFO - Progress: 27.0% (27/100) | Businesses: 540 | Elapsed: 0:10:48.625098 | ETA: 0:29:13.690096
+2025-08-25 08:21:44,447 - INFO - Saved 539 records to search_info.csv
+2025-08-25 08:21:44,448 - INFO - Waiting 2.2 seconds...
+2025-08-25 08:21:46,653 - INFO - 📄 Scraping page 28/100...
+2025-08-25 08:21:46,653 - INFO - Fetching page 28 (attempt 1/3)
+2025-08-25 08:21:50,522 - INFO - Found 20 businesses on page
+2025-08-25 08:22:02,003 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:22:02,004 - INFO - Progress: 28.0% (28/100) | Businesses: 560 | Elapsed: 0:11:06.232776 | ETA: 0:28:33.170016
+2025-08-25 08:22:02,046 - INFO - Saved 559 records to search_info.csv
+2025-08-25 08:22:02,049 - INFO - Waiting 3.2 seconds...
+2025-08-25 08:22:05,241 - INFO - 📄 Scraping page 29/100...
+2025-08-25 08:22:05,241 - INFO - Fetching page 29 (attempt 1/3)
+2025-08-25 08:22:08,965 - INFO - Found 20 businesses on page
+2025-08-25 08:22:20,477 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:22:20,478 - INFO - Progress: 29.0% (29/100) | Businesses: 580 | Elapsed: 0:11:24.708031 | ETA: 0:27:56.354162
+2025-08-25 08:22:20,518 - INFO - Saved 579 records to search_info.csv
+2025-08-25 08:22:20,521 - INFO - Waiting 3.2 seconds...
+2025-08-25 08:22:23,676 - INFO - 📄 Scraping page 30/100...
+2025-08-25 08:22:23,676 - INFO - Fetching page 30 (attempt 1/3)
+2025-08-25 08:22:28,342 - INFO - Found 20 businesses on page
+2025-08-25 08:22:39,881 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:22:39,881 - INFO - Progress: 30.0% (30/100) | Businesses: 600 | Elapsed: 0:11:44.111010 | ETA: 0:27:22.925690
+2025-08-25 08:22:39,931 - INFO - Saved 599 records to search_info.csv
+2025-08-25 08:22:39,932 - INFO - Waiting 1.9 seconds...
+2025-08-25 08:22:41,801 - INFO - 📄 Scraping page 31/100...
+2025-08-25 08:22:41,801 - INFO - Fetching page 31 (attempt 1/3)
+2025-08-25 08:22:45,799 - INFO - Found 20 businesses on page
+2025-08-25 08:22:57,271 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:22:57,271 - INFO - Progress: 31.0% (31/100) | Businesses: 620 | Elapsed: 0:12:01.501375 | ETA: 0:26:45.922422
+2025-08-25 08:22:57,315 - INFO - Saved 619 records to search_info.csv
+2025-08-25 08:22:57,316 - INFO - Waiting 2.4 seconds...
+2025-08-25 08:22:59,694 - INFO - 📄 Scraping page 32/100...
+2025-08-25 08:22:59,694 - INFO - Fetching page 32 (attempt 1/3)
+2025-08-25 08:23:03,555 - INFO - Found 20 businesses on page
+2025-08-25 08:23:15,083 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:23:15,083 - INFO - Progress: 32.0% (32/100) | Businesses: 640 | Elapsed: 0:12:19.313316 | ETA: 0:26:11.040788
+2025-08-25 08:23:15,128 - INFO - Saved 638 records to search_info.csv
+2025-08-25 08:23:15,129 - INFO - Waiting 2.6 seconds...
+2025-08-25 08:23:17,695 - INFO - 📄 Scraping page 33/100...
+2025-08-25 08:23:17,695 - INFO - Fetching page 33 (attempt 1/3)
+2025-08-25 08:23:22,245 - INFO - Found 20 businesses on page
+2025-08-25 08:23:40,697 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:23:40,697 - INFO - Progress: 33.0% (33/100) | Businesses: 660 | Elapsed: 0:12:44.927518 | ETA: 0:25:53.034674
+2025-08-25 08:23:40,764 - INFO - Saved 658 records to search_info.csv
+2025-08-25 08:23:40,766 - INFO - Waiting 3.3 seconds...
+2025-08-25 08:23:44,100 - INFO - 📄 Scraping page 34/100...
+2025-08-25 08:23:44,100 - INFO - Fetching page 34 (attempt 1/3)
+2025-08-25 08:23:47,972 - INFO - Found 20 businesses on page
+2025-08-25 08:23:59,386 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:23:59,387 - INFO - Progress: 34.0% (34/100) | Businesses: 680 | Elapsed: 0:13:03.617099 | ETA: 0:25:21.139092
+2025-08-25 08:23:59,432 - INFO - Saved 678 records to search_info.csv
+2025-08-25 08:23:59,433 - INFO - Waiting 3.0 seconds...
+2025-08-25 08:24:02,407 - INFO - 📄 Scraping page 35/100...
+2025-08-25 08:24:02,407 - INFO - Fetching page 35 (attempt 1/3)
+2025-08-25 08:24:05,991 - INFO - Found 20 businesses on page
+2025-08-25 08:24:18,137 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:24:18,138 - INFO - Progress: 35.0% (35/100) | Businesses: 700 | Elapsed: 0:13:22.368444 | ETA: 0:24:50.112845
+2025-08-25 08:24:18,196 - INFO - Saved 698 records to search_info.csv
+2025-08-25 08:24:18,197 - INFO - Waiting 2.2 seconds...
+2025-08-25 08:24:20,413 - INFO - 📄 Scraping page 36/100...
+2025-08-25 08:24:20,413 - INFO - Fetching page 36 (attempt 1/3)
+2025-08-25 08:24:24,610 - INFO - Found 20 businesses on page
+2025-08-25 08:24:36,032 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:24:36,032 - INFO - Progress: 36.0% (36/100) | Businesses: 720 | Elapsed: 0:13:40.261851 | ETA: 0:24:18.243264
+2025-08-25 08:24:36,079 - INFO - Saved 718 records to search_info.csv
+2025-08-25 08:24:36,081 - INFO - Waiting 2.5 seconds...
+2025-08-25 08:24:38,609 - INFO - 📄 Scraping page 37/100...
+2025-08-25 08:24:38,609 - INFO - Fetching page 37 (attempt 1/3)
+2025-08-25 08:24:42,550 - INFO - Found 20 businesses on page
+2025-08-25 08:24:55,270 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:24:55,270 - INFO - Progress: 37.0% (37/100) | Businesses: 740 | Elapsed: 0:13:59.500113 | ETA: 0:23:49.419096
+2025-08-25 08:24:55,312 - INFO - Saved 738 records to search_info.csv
+2025-08-25 08:24:55,315 - INFO - Waiting 2.4 seconds...
+2025-08-25 08:24:57,708 - INFO - 📄 Scraping page 38/100...
+2025-08-25 08:24:57,708 - INFO - Fetching page 38 (attempt 1/3)
+2025-08-25 08:25:01,824 - INFO - Found 20 businesses on page
+2025-08-25 08:25:22,692 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:25:22,692 - INFO - Progress: 38.0% (38/100) | Businesses: 760 | Elapsed: 0:14:26.922058 | ETA: 0:23:34.451756
+2025-08-25 08:25:22,742 - INFO - Saved 758 records to search_info.csv
+2025-08-25 08:25:22,745 - INFO - Waiting 3.0 seconds...
+2025-08-25 08:25:25,713 - INFO - 📄 Scraping page 39/100...
+2025-08-25 08:25:25,713 - INFO - Fetching page 39 (attempt 1/3)
+2025-08-25 08:25:29,785 - INFO - Found 20 businesses on page
+2025-08-25 08:25:41,334 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:25:41,334 - INFO - Progress: 39.0% (39/100) | Businesses: 780 | Elapsed: 0:14:45.564286 | ETA: 0:23:05.113397
+2025-08-25 08:25:41,385 - INFO - Saved 778 records to search_info.csv
+2025-08-25 08:25:41,388 - INFO - Waiting 2.4 seconds...
+2025-08-25 08:25:43,793 - INFO - 📄 Scraping page 40/100...
+2025-08-25 08:25:43,793 - INFO - Fetching page 40 (attempt 1/3)
+2025-08-25 08:25:47,491 - INFO - Found 20 businesses on page
+2025-08-25 08:25:58,894 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:25:58,894 - INFO - Progress: 40.0% (40/100) | Businesses: 800 | Elapsed: 0:15:03.124430 | ETA: 0:22:34.686660
+2025-08-25 08:25:58,941 - INFO - Saved 798 records to search_info.csv
+2025-08-25 08:25:58,942 - INFO - Waiting 2.3 seconds...
+2025-08-25 08:26:01,276 - INFO - 📄 Scraping page 41/100...
+2025-08-25 08:26:01,276 - INFO - Fetching page 41 (attempt 1/3)
+2025-08-25 08:26:05,414 - INFO - Found 20 businesses on page
+2025-08-25 08:26:16,837 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:26:16,838 - INFO - Progress: 41.0% (41/100) | Businesses: 820 | Elapsed: 0:15:21.068483 | ETA: 0:22:05.440015
+2025-08-25 08:26:16,886 - INFO - Saved 818 records to search_info.csv
+2025-08-25 08:26:16,887 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:26:19,734 - INFO - 📄 Scraping page 42/100...
+2025-08-25 08:26:19,734 - INFO - Fetching page 42 (attempt 1/3)
+2025-08-25 08:26:23,410 - INFO - Found 20 businesses on page
+2025-08-25 08:26:35,455 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:26:35,455 - INFO - Progress: 42.0% (42/100) | Businesses: 840 | Elapsed: 0:15:39.684861 | ETA: 0:21:37.660042
+2025-08-25 08:26:35,507 - INFO - Saved 838 records to search_info.csv
+2025-08-25 08:26:35,510 - INFO - Waiting 3.1 seconds...
+2025-08-25 08:26:38,645 - INFO - 📄 Scraping page 43/100...
+2025-08-25 08:26:38,645 - INFO - Fetching page 43 (attempt 1/3)
+2025-08-25 08:26:42,853 - INFO - Found 20 businesses on page
+2025-08-25 08:26:55,127 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:26:55,128 - INFO - Progress: 43.0% (43/100) | Businesses: 860 | Elapsed: 0:15:59.358640 | ETA: 0:21:11.707962
+2025-08-25 08:26:55,193 - INFO - Saved 858 records to search_info.csv
+2025-08-25 08:26:55,196 - INFO - Waiting 3.4 seconds...
+2025-08-25 08:26:58,596 - INFO - 📄 Scraping page 44/100...
+2025-08-25 08:26:58,596 - INFO - Fetching page 44 (attempt 1/3)
+2025-08-25 08:27:02,952 - INFO - Found 20 businesses on page
+2025-08-25 08:27:16,218 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:27:16,219 - INFO - Progress: 44.0% (44/100) | Businesses: 880 | Elapsed: 0:16:20.449105 | ETA: 0:20:47.844304
+2025-08-25 08:27:16,265 - INFO - Saved 878 records to search_info.csv
+2025-08-25 08:27:16,266 - INFO - Waiting 2.5 seconds...
+2025-08-25 08:27:18,781 - INFO - 📄 Scraping page 45/100...
+2025-08-25 08:27:18,781 - INFO - Fetching page 45 (attempt 1/3)
+2025-08-25 08:27:23,213 - INFO - Found 20 businesses on page
+2025-08-25 08:27:35,111 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:27:35,112 - INFO - Progress: 45.0% (45/100) | Businesses: 900 | Elapsed: 0:16:39.342548 | ETA: 0:20:21.418660
+2025-08-25 08:27:35,180 - INFO - Saved 898 records to search_info.csv
+2025-08-25 08:27:35,182 - INFO - Waiting 3.4 seconds...
+2025-08-25 08:27:38,576 - INFO - 📄 Scraping page 46/100...
+2025-08-25 08:27:38,576 - INFO - Fetching page 46 (attempt 1/3)
+2025-08-25 08:27:42,720 - INFO - Found 20 businesses on page
+2025-08-25 08:27:57,928 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:27:57,928 - INFO - Progress: 46.0% (46/100) | Businesses: 920 | Elapsed: 0:17:02.158448 | ETA: 0:19:59.925144
+2025-08-25 08:27:57,975 - INFO - Saved 918 records to search_info.csv
+2025-08-25 08:27:57,978 - INFO - Waiting 1.6 seconds...
+2025-08-25 08:27:59,534 - INFO - 📄 Scraping page 47/100...
+2025-08-25 08:27:59,534 - INFO - Fetching page 47 (attempt 1/3)
+2025-08-25 08:28:04,130 - INFO - Found 20 businesses on page
+2025-08-25 08:28:15,553 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:28:15,553 - INFO - Progress: 47.0% (47/100) | Businesses: 940 | Elapsed: 0:17:19.783240 | ETA: 0:19:32.521544
+2025-08-25 08:28:15,603 - INFO - Saved 938 records to search_info.csv
+2025-08-25 08:28:15,606 - INFO - Waiting 2.7 seconds...
+2025-08-25 08:28:18,332 - INFO - 📄 Scraping page 48/100...
+2025-08-25 08:28:18,332 - INFO - Fetching page 48 (attempt 1/3)
+2025-08-25 08:28:22,011 - INFO - Found 20 businesses on page
+2025-08-25 08:28:33,439 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:28:33,439 - INFO - Progress: 48.0% (48/100) | Businesses: 960 | Elapsed: 0:17:37.669410 | ETA: 0:19:05.808508
+2025-08-25 08:28:33,491 - INFO - Saved 958 records to search_info.csv
+2025-08-25 08:28:33,492 - INFO - Waiting 1.7 seconds...
+2025-08-25 08:28:35,159 - INFO - 📄 Scraping page 49/100...
+2025-08-25 08:28:35,159 - INFO - Fetching page 49 (attempt 1/3)
+2025-08-25 08:28:38,928 - INFO - Found 20 businesses on page
+2025-08-25 08:28:51,683 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:28:51,683 - INFO - Progress: 49.0% (49/100) | Businesses: 980 | Elapsed: 0:17:55.913106 | ETA: 0:18:39.827910
+2025-08-25 08:28:51,731 - INFO - Saved 978 records to search_info.csv
+2025-08-25 08:28:51,734 - INFO - Waiting 2.2 seconds...
+2025-08-25 08:28:53,940 - INFO - 📄 Scraping page 50/100...
+2025-08-25 08:28:53,940 - INFO - Fetching page 50 (attempt 1/3)
+2025-08-25 08:28:58,475 - INFO - Found 20 businesses on page
+2025-08-25 08:29:11,819 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:29:11,820 - INFO - Progress: 50.0% (50/100) | Businesses: 1000 | Elapsed: 0:18:16.049713 | ETA: 0:18:16.049700
+2025-08-25 08:29:11,891 - INFO - Saved 998 records to search_info.csv
+2025-08-25 08:29:11,893 - INFO - Waiting 3.2 seconds...
+2025-08-25 08:29:15,090 - INFO - 📄 Scraping page 51/100...
+2025-08-25 08:29:15,090 - INFO - Fetching page 51 (attempt 1/3)
+2025-08-25 08:29:18,933 - INFO - Found 20 businesses on page
+2025-08-25 08:29:34,982 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:29:34,983 - INFO - Progress: 51.0% (51/100) | Businesses: 1020 | Elapsed: 0:18:39.213653 | ETA: 0:17:55.322934
+2025-08-25 08:29:35,046 - INFO - Saved 1018 records to search_info.csv
+2025-08-25 08:29:35,047 - INFO - Waiting 3.2 seconds...
+2025-08-25 08:29:38,228 - INFO - 📄 Scraping page 52/100...
+2025-08-25 08:29:38,228 - INFO - Fetching page 52 (attempt 1/3)
+2025-08-25 08:29:43,070 - INFO - Found 20 businesses on page
+2025-08-25 08:29:55,667 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:29:55,668 - INFO - Progress: 52.0% (52/100) | Businesses: 1040 | Elapsed: 0:18:59.898005 | ETA: 0:17:32.213520
+2025-08-25 08:29:55,719 - INFO - Saved 1038 records to search_info.csv
+2025-08-25 08:29:55,722 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:29:58,563 - INFO - 📄 Scraping page 53/100...
+2025-08-25 08:29:58,563 - INFO - Fetching page 53 (attempt 1/3)
+2025-08-25 08:30:02,706 - INFO - Found 20 businesses on page
+2025-08-25 08:30:16,190 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:30:16,190 - INFO - Progress: 53.0% (53/100) | Businesses: 1060 | Elapsed: 0:19:20.419958 | ETA: 0:17:09.051652
+2025-08-25 08:30:16,261 - INFO - Saved 1058 records to search_info.csv
+2025-08-25 08:30:16,262 - INFO - Waiting 3.3 seconds...
+2025-08-25 08:30:19,564 - INFO - 📄 Scraping page 54/100...
+2025-08-25 08:30:19,564 - INFO - Fetching page 54 (attempt 1/3)
+2025-08-25 08:30:23,942 - INFO - Found 20 businesses on page
+2025-08-25 08:30:35,430 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:30:35,430 - INFO - Progress: 54.0% (54/100) | Businesses: 1080 | Elapsed: 0:19:39.660144 | ETA: 0:16:44.895668
+2025-08-25 08:30:35,487 - INFO - Saved 1078 records to search_info.csv
+2025-08-25 08:30:35,488 - INFO - Waiting 1.9 seconds...
+2025-08-25 08:30:37,420 - INFO - 📄 Scraping page 55/100...
+2025-08-25 08:30:37,420 - INFO - Fetching page 55 (attempt 1/3)
+2025-08-25 08:30:41,998 - INFO - Found 20 businesses on page
+2025-08-25 08:30:54,045 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:30:54,045 - INFO - Progress: 55.0% (55/100) | Businesses: 1100 | Elapsed: 0:19:58.274848 | ETA: 0:16:20.406675
+2025-08-25 08:30:54,098 - INFO - Saved 1098 records to search_info.csv
+2025-08-25 08:30:54,100 - INFO - Waiting 1.5 seconds...
+2025-08-25 08:30:55,632 - INFO - 📄 Scraping page 56/100...
+2025-08-25 08:30:55,632 - INFO - Fetching page 56 (attempt 1/3)
+2025-08-25 08:31:00,119 - INFO - Found 20 businesses on page
+2025-08-25 08:31:15,018 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:31:15,019 - INFO - Progress: 56.0% (56/100) | Businesses: 1120 | Elapsed: 0:20:19.248875 | ETA: 0:15:57.981244
+2025-08-25 08:31:15,075 - INFO - Saved 1118 records to search_info.csv
+2025-08-25 08:31:15,076 - INFO - Waiting 3.3 seconds...
+2025-08-25 08:31:18,334 - INFO - 📄 Scraping page 57/100...
+2025-08-25 08:31:18,334 - INFO - Fetching page 57 (attempt 1/3)
+2025-08-25 08:31:22,580 - INFO - Found 20 businesses on page
+2025-08-25 08:31:34,813 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:31:34,813 - INFO - Progress: 57.0% (57/100) | Businesses: 1140 | Elapsed: 0:20:39.043691 | ETA: 0:15:34.717187
+2025-08-25 08:31:34,871 - INFO - Saved 1138 records to search_info.csv
+2025-08-25 08:31:34,872 - INFO - Waiting 2.5 seconds...
+2025-08-25 08:31:37,386 - INFO - 📄 Scraping page 58/100...
+2025-08-25 08:31:37,386 - INFO - Fetching page 58 (attempt 1/3)
+2025-08-25 08:31:41,514 - INFO - Found 20 businesses on page
+2025-08-25 08:31:53,180 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:31:53,180 - INFO - Progress: 58.0% (58/100) | Businesses: 1160 | Elapsed: 0:20:57.410258 | ETA: 0:15:10.538454
+2025-08-25 08:31:53,235 - INFO - Saved 1158 records to search_info.csv
+2025-08-25 08:31:53,236 - INFO - Waiting 3.1 seconds...
+2025-08-25 08:31:56,313 - INFO - 📄 Scraping page 59/100...
+2025-08-25 08:31:56,313 - INFO - Fetching page 59 (attempt 1/3)
+2025-08-25 08:32:00,490 - INFO - Found 20 businesses on page
+2025-08-25 08:32:11,925 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:32:11,925 - INFO - Progress: 59.0% (59/100) | Businesses: 1180 | Elapsed: 0:21:16.155385 | ETA: 0:14:46.819832
+2025-08-25 08:32:11,980 - INFO - Saved 1178 records to search_info.csv
+2025-08-25 08:32:11,982 - INFO - Waiting 2.2 seconds...
+2025-08-25 08:32:14,145 - INFO - 📄 Scraping page 60/100...
+2025-08-25 08:32:14,145 - INFO - Fetching page 60 (attempt 1/3)
+2025-08-25 08:32:18,229 - INFO - Found 20 businesses on page
+2025-08-25 08:32:30,114 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:32:30,114 - INFO - Progress: 60.0% (60/100) | Businesses: 1200 | Elapsed: 0:21:34.343778 | ETA: 0:14:22.895840
+2025-08-25 08:32:30,175 - INFO - Saved 1198 records to search_info.csv
+2025-08-25 08:32:30,176 - INFO - Waiting 2.3 seconds...
+2025-08-25 08:32:32,429 - INFO - 📄 Scraping page 61/100...
+2025-08-25 08:32:32,429 - INFO - Fetching page 61 (attempt 1/3)
+2025-08-25 08:32:36,907 - INFO - Found 20 businesses on page
+2025-08-25 08:32:51,284 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:32:51,284 - INFO - Progress: 61.0% (61/100) | Businesses: 1220 | Elapsed: 0:21:55.514321 | ETA: 0:14:01.066551
+2025-08-25 08:32:51,343 - INFO - Saved 1218 records to search_info.csv
+2025-08-25 08:32:51,344 - INFO - Waiting 2.5 seconds...
+2025-08-25 08:32:53,816 - INFO - 📄 Scraping page 62/100...
+2025-08-25 08:32:53,816 - INFO - Fetching page 62 (attempt 1/3)
+2025-08-25 08:32:58,064 - INFO - Found 20 businesses on page
+2025-08-25 08:33:09,742 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:33:09,743 - INFO - Progress: 62.0% (62/100) | Businesses: 1240 | Elapsed: 0:22:13.972925 | ETA: 0:13:37.596296
+2025-08-25 08:33:09,814 - INFO - Saved 1238 records to search_info.csv
+2025-08-25 08:33:09,815 - INFO - Waiting 3.1 seconds...
+2025-08-25 08:33:12,875 - INFO - 📄 Scraping page 63/100...
+2025-08-25 08:33:12,875 - INFO - Fetching page 63 (attempt 1/3)
+2025-08-25 08:33:17,237 - INFO - Found 20 businesses on page
+2025-08-25 08:33:28,730 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:33:28,730 - INFO - Progress: 63.0% (63/100) | Businesses: 1260 | Elapsed: 0:22:32.960114 | ETA: 0:13:14.595609
+2025-08-25 08:33:28,791 - INFO - Saved 1258 records to search_info.csv
+2025-08-25 08:33:28,792 - INFO - Waiting 2.1 seconds...
+2025-08-25 08:33:30,934 - INFO - 📄 Scraping page 64/100...
+2025-08-25 08:33:30,934 - INFO - Fetching page 64 (attempt 1/3)
+2025-08-25 08:33:35,535 - INFO - Found 20 businesses on page
+2025-08-25 08:33:50,961 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:33:50,962 - INFO - Progress: 64.0% (64/100) | Businesses: 1280 | Elapsed: 0:22:55.191788 | ETA: 0:12:53.545392
+2025-08-25 08:33:51,018 - INFO - Saved 1278 records to search_info.csv
+2025-08-25 08:33:51,019 - INFO - Waiting 3.0 seconds...
+2025-08-25 08:33:54,024 - INFO - 📄 Scraping page 65/100...
+2025-08-25 08:33:54,024 - INFO - Fetching page 65 (attempt 1/3)
+2025-08-25 08:33:57,938 - INFO - Found 20 businesses on page
+2025-08-25 08:34:14,921 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:34:14,922 - INFO - Progress: 65.0% (65/100) | Businesses: 1300 | Elapsed: 0:23:19.151661 | ETA: 0:12:33.389350
+2025-08-25 08:34:14,977 - INFO - Saved 1298 records to search_info.csv
+2025-08-25 08:34:14,978 - INFO - Waiting 1.9 seconds...
+2025-08-25 08:34:16,884 - INFO - 📄 Scraping page 66/100...
+2025-08-25 08:34:16,884 - INFO - Fetching page 66 (attempt 1/3)
+2025-08-25 08:34:20,883 - INFO - Found 20 businesses on page
+2025-08-25 08:34:33,356 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:34:33,356 - INFO - Progress: 66.0% (66/100) | Businesses: 1320 | Elapsed: 0:23:37.586140 | ETA: 0:12:10.271652
+2025-08-25 08:34:33,426 - INFO - Saved 1318 records to search_info.csv
+2025-08-25 08:34:33,428 - INFO - Waiting 2.4 seconds...
+2025-08-25 08:34:35,811 - INFO - 📄 Scraping page 67/100...
+2025-08-25 08:34:35,811 - INFO - Fetching page 67 (attempt 1/3)
+2025-08-25 08:34:39,764 - INFO - Found 20 businesses on page
+2025-08-25 08:34:51,649 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:34:51,650 - INFO - Progress: 67.0% (67/100) | Businesses: 1340 | Elapsed: 0:23:55.879705 | ETA: 0:11:47.224320
+2025-08-25 08:34:51,712 - INFO - Saved 1338 records to search_info.csv
+2025-08-25 08:34:51,713 - INFO - Waiting 2.5 seconds...
+2025-08-25 08:34:54,179 - INFO - 📄 Scraping page 68/100...
+2025-08-25 08:34:54,179 - INFO - Fetching page 68 (attempt 1/3)
+2025-08-25 08:34:58,742 - INFO - Found 20 businesses on page
+2025-08-25 08:35:10,169 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:35:10,169 - INFO - Progress: 68.0% (68/100) | Businesses: 1360 | Elapsed: 0:24:14.398944 | ETA: 0:11:24.423040
+2025-08-25 08:35:10,234 - INFO - Saved 1358 records to search_info.csv
+2025-08-25 08:35:10,235 - INFO - Waiting 2.7 seconds...
+2025-08-25 08:35:12,985 - INFO - 📄 Scraping page 69/100...
+2025-08-25 08:35:12,986 - INFO - Fetching page 69 (attempt 1/3)
+2025-08-25 08:35:17,394 - INFO - Found 20 businesses on page
+2025-08-25 08:35:28,823 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:35:28,823 - INFO - Progress: 69.0% (69/100) | Businesses: 1380 | Elapsed: 0:24:33.053435 | ETA: 0:11:01.806631
+2025-08-25 08:35:28,881 - INFO - Saved 1378 records to search_info.csv
+2025-08-25 08:35:28,884 - INFO - Waiting 2.1 seconds...
+2025-08-25 08:35:30,977 - INFO - 📄 Scraping page 70/100...
+2025-08-25 08:35:30,977 - INFO - Fetching page 70 (attempt 1/3)
+2025-08-25 08:35:35,309 - INFO - Found 20 businesses on page
+2025-08-25 08:35:48,089 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:35:48,089 - INFO - Progress: 70.0% (70/100) | Businesses: 1400 | Elapsed: 0:24:52.318918 | ETA: 0:10:39.565260
+2025-08-25 08:35:48,155 - INFO - Saved 1398 records to search_info.csv
+2025-08-25 08:35:48,157 - INFO - Waiting 1.5 seconds...
+2025-08-25 08:35:49,676 - INFO - 📄 Scraping page 71/100...
+2025-08-25 08:35:49,676 - INFO - Fetching page 71 (attempt 1/3)
+2025-08-25 08:35:53,998 - INFO - Found 20 businesses on page
+2025-08-25 08:36:05,741 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:36:05,742 - INFO - Progress: 71.0% (71/100) | Businesses: 1420 | Elapsed: 0:25:09.972293 | ETA: 0:10:16.749235
+2025-08-25 08:36:05,803 - INFO - Saved 1418 records to search_info.csv
+2025-08-25 08:36:05,804 - INFO - Waiting 3.3 seconds...
+2025-08-25 08:36:09,129 - INFO - 📄 Scraping page 72/100...
+2025-08-25 08:36:09,129 - INFO - Fetching page 72 (attempt 1/3)
+2025-08-25 08:36:13,827 - INFO - Found 20 businesses on page
+2025-08-25 08:36:26,064 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:36:26,064 - INFO - Progress: 72.0% (72/100) | Businesses: 1440 | Elapsed: 0:25:30.294483 | ETA: 0:09:55.114520
+2025-08-25 08:36:26,127 - INFO - Saved 1438 records to search_info.csv
+2025-08-25 08:36:26,128 - INFO - Waiting 2.4 seconds...
+2025-08-25 08:36:28,489 - INFO - 📄 Scraping page 73/100...
+2025-08-25 08:36:28,489 - INFO - Fetching page 73 (attempt 1/3)
+2025-08-25 08:36:32,949 - INFO - Found 20 businesses on page
+2025-08-25 08:36:44,855 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:36:44,856 - INFO - Progress: 73.0% (73/100) | Businesses: 1460 | Elapsed: 0:25:49.086567 | ETA: 0:09:32.949828
+2025-08-25 08:36:44,932 - INFO - Saved 1458 records to search_info.csv
+2025-08-25 08:36:44,934 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:36:47,781 - INFO - 📄 Scraping page 74/100...
+2025-08-25 08:36:47,781 - INFO - Fetching page 74 (attempt 1/3)
+2025-08-25 08:36:52,174 - INFO - Found 20 businesses on page
+2025-08-25 08:37:03,576 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:37:03,576 - INFO - Progress: 74.0% (74/100) | Businesses: 1480 | Elapsed: 0:26:07.806555 | ETA: 0:09:10.850950
+2025-08-25 08:37:03,636 - INFO - Saved 1478 records to search_info.csv
+2025-08-25 08:37:03,638 - INFO - Waiting 2.3 seconds...
+2025-08-25 08:37:05,937 - INFO - 📄 Scraping page 75/100...
+2025-08-25 08:37:05,937 - INFO - Fetching page 75 (attempt 1/3)
+2025-08-25 08:37:10,468 - INFO - Found 20 businesses on page
+2025-08-25 08:37:24,923 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:37:24,923 - INFO - Progress: 75.0% (75/100) | Businesses: 1500 | Elapsed: 0:26:29.152910 | ETA: 0:08:49.717625
+2025-08-25 08:37:24,985 - INFO - Saved 1498 records to search_info.csv
+2025-08-25 08:37:24,986 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:37:27,782 - INFO - 📄 Scraping page 76/100...
+2025-08-25 08:37:27,782 - INFO - Fetching page 76 (attempt 1/3)
+2025-08-25 08:37:32,038 - INFO - Found 20 businesses on page
+2025-08-25 08:37:43,714 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:37:43,714 - INFO - Progress: 76.0% (76/100) | Businesses: 1520 | Elapsed: 0:26:47.944658 | ETA: 0:08:27.772008
+2025-08-25 08:37:43,774 - INFO - Saved 1518 records to search_info.csv
+2025-08-25 08:37:43,775 - INFO - Waiting 3.0 seconds...
+2025-08-25 08:37:46,795 - INFO - 📄 Scraping page 77/100...
+2025-08-25 08:37:46,795 - INFO - Fetching page 77 (attempt 1/3)
+2025-08-25 08:37:52,858 - INFO - Found 20 businesses on page
+2025-08-25 08:38:06,000 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:38:06,000 - INFO - Progress: 77.0% (77/100) | Businesses: 1540 | Elapsed: 0:27:10.229882 | ETA: 0:08:06.951791
+2025-08-25 08:38:06,075 - INFO - Saved 1538 records to search_info.csv
+2025-08-25 08:38:06,076 - INFO - Waiting 3.2 seconds...
+2025-08-25 08:38:09,279 - INFO - 📄 Scraping page 78/100...
+2025-08-25 08:38:09,279 - INFO - Fetching page 78 (attempt 1/3)
+2025-08-25 08:38:13,724 - INFO - Found 20 businesses on page
+2025-08-25 08:38:25,453 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:38:25,453 - INFO - Progress: 78.0% (78/100) | Businesses: 1560 | Elapsed: 0:27:29.683542 | ETA: 0:07:45.295358
+2025-08-25 08:38:25,520 - INFO - Saved 1558 records to search_info.csv
+2025-08-25 08:38:25,522 - INFO - Waiting 2.1 seconds...
+2025-08-25 08:38:27,606 - INFO - 📄 Scraping page 79/100...
+2025-08-25 08:38:27,606 - INFO - Fetching page 79 (attempt 1/3)
+2025-08-25 08:38:32,021 - INFO - Found 20 businesses on page
+2025-08-25 08:38:50,351 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:38:50,351 - INFO - Progress: 79.0% (79/100) | Businesses: 1580 | Elapsed: 0:27:54.580932 | ETA: 0:07:25.141767
+2025-08-25 08:38:50,419 - INFO - Saved 1578 records to search_info.csv
+2025-08-25 08:38:50,420 - INFO - Waiting 2.7 seconds...
+2025-08-25 08:38:53,118 - INFO - 📄 Scraping page 80/100...
+2025-08-25 08:38:53,118 - INFO - Fetching page 80 (attempt 1/3)
+2025-08-25 08:38:57,420 - INFO - Found 20 businesses on page
+2025-08-25 08:39:14,173 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:39:14,174 - INFO - Progress: 80.0% (80/100) | Businesses: 1600 | Elapsed: 0:28:18.404152 | ETA: 0:07:04.601040
+2025-08-25 08:39:14,234 - INFO - Saved 1598 records to search_info.csv
+2025-08-25 08:39:14,235 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:39:17,006 - INFO - 📄 Scraping page 81/100...
+2025-08-25 08:39:17,006 - INFO - Fetching page 81 (attempt 1/3)
+2025-08-25 08:39:21,668 - INFO - Found 20 businesses on page
+2025-08-25 08:39:34,362 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:39:34,362 - INFO - Progress: 81.0% (81/100) | Businesses: 1620 | Elapsed: 0:28:38.592286 | ETA: 0:06:43.126591
+2025-08-25 08:39:34,429 - INFO - Saved 1618 records to search_info.csv
+2025-08-25 08:39:34,431 - INFO - Waiting 2.5 seconds...
+2025-08-25 08:39:36,905 - INFO - 📄 Scraping page 82/100...
+2025-08-25 08:39:36,905 - INFO - Fetching page 82 (attempt 1/3)
+2025-08-25 08:39:40,586 - INFO - Found 20 businesses on page
+2025-08-25 08:39:52,194 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:39:52,194 - INFO - Progress: 82.0% (82/100) | Businesses: 1640 | Elapsed: 0:28:56.424192 | ETA: 0:06:21.166290
+2025-08-25 08:39:52,258 - INFO - Saved 1638 records to search_info.csv
+2025-08-25 08:39:52,260 - INFO - Waiting 2.1 seconds...
+2025-08-25 08:39:54,351 - INFO - 📄 Scraping page 83/100...
+2025-08-25 08:39:54,351 - INFO - Fetching page 83 (attempt 1/3)
+2025-08-25 08:39:58,082 - INFO - Found 20 businesses on page
+2025-08-25 08:40:10,702 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:40:10,702 - INFO - Progress: 83.0% (83/100) | Businesses: 1660 | Elapsed: 0:29:14.932146 | ETA: 0:05:59.443937
+2025-08-25 08:40:10,772 - INFO - Saved 1658 records to search_info.csv
+2025-08-25 08:40:10,774 - INFO - Waiting 1.6 seconds...
+2025-08-25 08:40:12,351 - INFO - 📄 Scraping page 84/100...
+2025-08-25 08:40:12,351 - INFO - Fetching page 84 (attempt 1/3)
+2025-08-25 08:40:16,862 - INFO - Found 20 businesses on page
+2025-08-25 08:40:28,274 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:40:28,274 - INFO - Progress: 84.0% (84/100) | Businesses: 1680 | Elapsed: 0:29:32.504166 | ETA: 0:05:37.619840
+2025-08-25 08:40:28,337 - INFO - Saved 1678 records to search_info.csv
+2025-08-25 08:40:28,341 - INFO - Waiting 3.2 seconds...
+2025-08-25 08:40:31,504 - INFO - 📄 Scraping page 85/100...
+2025-08-25 08:40:31,504 - INFO - Fetching page 85 (attempt 1/3)
+2025-08-25 08:40:35,861 - INFO - Found 20 businesses on page
+2025-08-25 08:40:47,346 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:40:47,347 - INFO - Progress: 85.0% (85/100) | Businesses: 1700 | Elapsed: 0:29:51.576308 | ETA: 0:05:16.160520
+2025-08-25 08:40:47,419 - INFO - Saved 1698 records to search_info.csv
+2025-08-25 08:40:47,421 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:40:50,269 - INFO - 📄 Scraping page 86/100...
+2025-08-25 08:40:50,269 - INFO - Fetching page 86 (attempt 1/3)
+2025-08-25 08:40:53,927 - INFO - Found 20 businesses on page
+2025-08-25 08:41:05,344 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:41:05,344 - INFO - Progress: 86.0% (86/100) | Businesses: 1720 | Elapsed: 0:30:09.574567 | ETA: 0:04:54.581910
+2025-08-25 08:41:05,408 - INFO - Saved 1718 records to search_info.csv
+2025-08-25 08:41:05,410 - INFO - Waiting 1.7 seconds...
+2025-08-25 08:41:07,065 - INFO - 📄 Scraping page 87/100...
+2025-08-25 08:41:07,066 - INFO - Fetching page 87 (attempt 1/3)
+2025-08-25 08:41:11,497 - INFO - Found 20 businesses on page
+2025-08-25 08:41:22,964 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:41:22,965 - INFO - Progress: 87.0% (87/100) | Businesses: 1740 | Elapsed: 0:30:27.195243 | ETA: 0:04:33.029172
+2025-08-25 08:41:23,030 - INFO - Saved 1738 records to search_info.csv
+2025-08-25 08:41:23,032 - INFO - Waiting 2.6 seconds...
+2025-08-25 08:41:25,669 - INFO - 📄 Scraping page 88/100...
+2025-08-25 08:41:25,669 - INFO - Fetching page 88 (attempt 1/3)
+2025-08-25 08:41:31,399 - INFO - Found 20 businesses on page
+2025-08-25 08:41:43,918 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:41:43,919 - INFO - Progress: 88.0% (88/100) | Businesses: 1760 | Elapsed: 0:30:48.148857 | ETA: 0:04:12.020304
+2025-08-25 08:41:43,985 - INFO - Saved 1758 records to search_info.csv
+2025-08-25 08:41:43,987 - INFO - Waiting 2.3 seconds...
+2025-08-25 08:41:46,243 - INFO - 📄 Scraping page 89/100...
+2025-08-25 08:41:46,243 - INFO - Fetching page 89 (attempt 1/3)
+2025-08-25 08:41:50,370 - INFO - Found 20 businesses on page
+2025-08-25 08:42:06,072 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:42:06,073 - INFO - Progress: 89.0% (89/100) | Businesses: 1780 | Elapsed: 0:31:10.302972 | ETA: 0:03:51.161040
+2025-08-25 08:42:06,143 - INFO - Saved 1778 records to search_info.csv
+2025-08-25 08:42:06,144 - INFO - Waiting 3.0 seconds...
+2025-08-25 08:42:09,182 - INFO - 📄 Scraping page 90/100...
+2025-08-25 08:42:09,182 - INFO - Fetching page 90 (attempt 1/3)
+2025-08-25 08:42:13,400 - INFO - Found 20 businesses on page
+2025-08-25 08:42:27,171 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:42:27,171 - INFO - Progress: 90.0% (90/100) | Businesses: 1800 | Elapsed: 0:31:31.401436 | ETA: 0:03:30.155720
+2025-08-25 08:42:27,239 - INFO - Saved 1798 records to search_info.csv
+2025-08-25 08:42:27,241 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:42:30,058 - INFO - 📄 Scraping page 91/100...
+2025-08-25 08:42:30,060 - INFO - Fetching page 91 (attempt 1/3)
+2025-08-25 08:42:34,803 - INFO - Found 20 businesses on page
+2025-08-25 08:42:46,390 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:42:46,390 - INFO - Progress: 91.0% (91/100) | Businesses: 1820 | Elapsed: 0:31:50.620243 | ETA: 0:03:08.962443
+2025-08-25 08:42:46,459 - INFO - Saved 1818 records to search_info.csv
+2025-08-25 08:42:46,461 - INFO - Waiting 1.9 seconds...
+2025-08-25 08:42:48,408 - INFO - 📄 Scraping page 92/100...
+2025-08-25 08:42:48,408 - INFO - Fetching page 92 (attempt 1/3)
+2025-08-25 08:42:52,414 - INFO - Found 20 businesses on page
+2025-08-25 08:43:04,937 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:43:04,937 - INFO - Progress: 92.0% (92/100) | Businesses: 1840 | Elapsed: 0:32:09.167485 | ETA: 0:02:47.753696
+2025-08-25 08:43:05,003 - INFO - Saved 1838 records to search_info.csv
+2025-08-25 08:43:05,004 - INFO - Waiting 1.6 seconds...
+2025-08-25 08:43:06,607 - INFO - 📄 Scraping page 93/100...
+2025-08-25 08:43:06,607 - INFO - Fetching page 93 (attempt 1/3)
+2025-08-25 08:43:11,020 - INFO - Found 20 businesses on page
+2025-08-25 08:43:26,614 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:43:26,615 - INFO - Progress: 93.0% (93/100) | Businesses: 1860 | Elapsed: 0:32:30.844102 | ETA: 0:02:26.837726
+2025-08-25 08:43:26,680 - INFO - Saved 1858 records to search_info.csv
+2025-08-25 08:43:26,682 - INFO - Waiting 1.8 seconds...
+2025-08-25 08:43:28,503 - INFO - 📄 Scraping page 94/100...
+2025-08-25 08:43:28,503 - INFO - Fetching page 94 (attempt 1/3)
+2025-08-25 08:43:33,835 - INFO - Found 20 businesses on page
+2025-08-25 08:43:54,640 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:43:54,641 - INFO - Progress: 94.0% (94/100) | Businesses: 1880 | Elapsed: 0:32:58.871508 | ETA: 0:02:06.310950
+2025-08-25 08:43:54,711 - INFO - Saved 1878 records to search_info.csv
+2025-08-25 08:43:54,712 - INFO - Waiting 2.7 seconds...
+2025-08-25 08:43:57,390 - INFO - 📄 Scraping page 95/100...
+2025-08-25 08:43:57,390 - INFO - Fetching page 95 (attempt 1/3)
+2025-08-25 08:44:02,171 - INFO - Found 20 businesses on page
+2025-08-25 08:44:15,455 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:44:15,456 - INFO - Progress: 95.0% (95/100) | Businesses: 1900 | Elapsed: 0:33:19.686393 | ETA: 0:01:45.246650
+2025-08-25 08:44:15,523 - INFO - Saved 1898 records to search_info.csv
+2025-08-25 08:44:15,525 - INFO - Waiting 1.6 seconds...
+2025-08-25 08:44:17,117 - INFO - 📄 Scraping page 96/100...
+2025-08-25 08:44:17,117 - INFO - Fetching page 96 (attempt 1/3)
+2025-08-25 08:44:21,433 - INFO - Found 20 businesses on page
+2025-08-25 08:44:35,610 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:44:35,610 - INFO - Progress: 96.0% (96/100) | Businesses: 1920 | Elapsed: 0:33:39.840084 | ETA: 0:01:24.160004
+2025-08-25 08:44:35,683 - INFO - Saved 1918 records to search_info.csv
+2025-08-25 08:44:35,685 - INFO - Waiting 3.0 seconds...
+2025-08-25 08:44:38,672 - INFO - 📄 Scraping page 97/100...
+2025-08-25 08:44:38,672 - INFO - Fetching page 97 (attempt 1/3)
+2025-08-25 08:44:43,804 - INFO - Found 20 businesses on page
+2025-08-25 08:44:55,268 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:44:55,269 - INFO - Progress: 97.0% (97/100) | Businesses: 1940 | Elapsed: 0:33:59.498760 | ETA: 0:01:03.077280
+2025-08-25 08:44:55,341 - INFO - Saved 1938 records to search_info.csv
+2025-08-25 08:44:55,343 - INFO - Waiting 2.8 seconds...
+2025-08-25 08:44:58,121 - INFO - 📄 Scraping page 98/100...
+2025-08-25 08:44:58,121 - INFO - Fetching page 98 (attempt 1/3)
+2025-08-25 08:45:02,047 - INFO - Found 20 businesses on page
+2025-08-25 08:45:13,573 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:45:13,574 - INFO - Progress: 98.0% (98/100) | Businesses: 1960 | Elapsed: 0:34:17.803815 | ETA: 0:00:41.995996
+2025-08-25 08:45:13,639 - INFO - Saved 1958 records to search_info.csv
+2025-08-25 08:45:13,640 - INFO - Waiting 2.1 seconds...
+2025-08-25 08:45:15,788 - INFO - 📄 Scraping page 99/100...
+2025-08-25 08:45:15,788 - INFO - Fetching page 99 (attempt 1/3)
+2025-08-25 08:45:19,849 - INFO - Found 20 businesses on page
+2025-08-25 08:45:32,158 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:45:32,158 - INFO - Progress: 99.0% (99/100) | Businesses: 1980 | Elapsed: 0:34:36.388447 | ETA: 0:00:20.973621
+2025-08-25 08:45:32,229 - INFO - Saved 1978 records to search_info.csv
+2025-08-25 08:45:32,230 - INFO - Waiting 3.3 seconds...
+2025-08-25 08:45:35,559 - INFO - 📄 Scraping page 100/100...
+2025-08-25 08:45:35,560 - INFO - Fetching page 100 (attempt 1/3)
+2025-08-25 08:45:40,379 - INFO - Found 20 businesses on page
+2025-08-25 08:45:54,859 - INFO - Successfully parsed 20 businesses
+2025-08-25 08:45:54,860 - INFO - Progress: 100.0% (100/100) | Businesses: 2000 | Elapsed: 0:34:59.090407 | ETA: 0:00:00
+2025-08-25 08:45:54,928 - INFO - Saved 1998 records to search_info.csv
+2025-08-25 08:45:58,785 - INFO - WebDriver closed successfully
+2025-08-25 08:45:59,744 - INFO - Saved 2000 records to search_info.xlsx
+2025-08-25 08:45:59,804 - INFO - Saved 2000 records to search_info.json
+2025-08-25 08:45:59,806 - INFO - ✅ Scraping complete! 2000 businesses saved in 0:35:04.036540
